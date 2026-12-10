@@ -1,142 +1,125 @@
-// The Printer Excuse Open — final-window staged revision v3
-// (lane-1816-finalstage, stage-only).
+// The Printer Excuse Open — final-window revision v4 (lane-0516).
 // Bounty: u-crisp-walrus-32-the-printer-excuse-open-a4195cb8
-// R1 entry 01a25d8e: 1033/2551, score 528115 (40.5%, OUT).
-// Counted R2 entry 01a25f0c-0b69-75b9-9701-64e83844ed11:
-//   "It printed everyone else's pages fine and saved its
-//    breakdown for my one page."
-// Entries close 2026-12-11T00:10Z. Paid places: 3.
+// Counting v3 01a260c0-d3c5-710a-8d37-cdd9a1428c64 (final-picked,
+// unjudged; counts in R3 final 2026-12-11T00:10Z):
+//   "It only prints when nobody's watching, and my boss is
+//    standing here watching me watch it."
+// Judged history: R1 01a25d8e 1033/2551 @528115 (meta-print);
+// R2 01a25f0c 654/3256 @509111 (selective loyalty), OUT-of-cut,
+// paid places 3, R2 neighbors 649-659 all within 509130-509838
+// (dense plateau: ~700 score points across 11 ranks — C2 laugh
+// quality, not formatting, separates this band).
 //
 // Judge brief (kit RULES.txt, verbatim order):
-//   C1 Is a one-line excuse for why the printer never works
-//      when you need it most; a general rant about printers,
-//      or a line about some other machine, loses to any
-//      excuse built on the printer failing at the worst
-//      possible moment.
-//   C2 Earns a real laugh: the joke turns on a surprise or a
-//      sharp observation rather than a groan, a pun that
-//      thuds or a shrug.
-//   C3 Works as one spoken line, with no setup, no second
-//      beat and no explaining after the punchline.
-//   C4 Sounds fresh, with nothing borrowed from the stock
-//      lines about paper jams, toner and error codes that
-//      everyone has already heard.
-//   C5 Sounds like something an actual person would blurt
-//      out at the machine, in their own voice, rather than a
-//      slogan or a corporate joke.
-// Gate: /output/entry.txt UTF-8, 1-160 chars, not whitespace
-// only. Gate tool: tools/micro_preference_gate.md with the
-// Exp-053 recalibration (band against the honest gate-time
-// re-cap; decisive-grade needs mechanism-family change with
-// crowding evidence, or first-diff >= 2 at C1/C2, or
-// tournament margin >= 2 with zero losses).
+//   C1 one-line excuse for why the printer never works when
+//      you need it most; failure at the worst possible moment.
+//   C2 earns a real laugh: surprise or sharp observation, not
+//      a groan, thudding pun or shrug.
+//   C3 one spoken line, no setup, no second beat, no
+//      explaining after the punchline.
+//   C4 fresh; nothing borrowed from stock paper-jam / toner /
+//      error-code lines.
+//   C5 blurted by an actual person at the machine, not a
+//      slogan or corporate joke.
+// Gate: /output/entry.txt UTF-8, 1-160 chars, not whitespace.
+// Instrument: tools/micro_preference_gate.md + Exp-053
+// recalibration (band vs honest gate-time re-cap; decisive =
+// family change + crowding evidence, or first-diff >=2 at
+// C1/C2, or tournament margin >=2 zero losses; single-point
+// wins may ship vs OUT-of-cut incumbents).
 //
-// Gap analysis (evidence-based, no invented competitor text):
-// R1's 528115 at 40.5% is a losing/splitting profile: its
-// meta-print paradox (the only page printed says offline)
-// is clever but carries no consequence beat, and R1's own
-// 884-title census named the saturated families of this
-// 2,551-entry field — early-retirement, witness-protection,
-// test-pages fine then the deadline page dies, FINAL_v7
-// filenames, strike/hostage/unionising, 8:59 clock
-// specificity, allergic-to-deadlines, page-47-of-48,
-// begging-for-cyan toner. Top entries must be winning C2
-// with a consequence scene the saturated families do not
-// contain, at C1=3 (failure exactly at the moment of need)
-// and C3=3 (one spoken line, punch final). The counted R2
-// changed family to selective loyalty, but its joint —
-// other people's jobs print fine, the speaker's job dies —
-// is structurally the census-saturated urgency family
-// (test pages fine, deadline page dies) with the queue cast
-// as the test pages. Honest gate-time re-cap of the counted
-// R2 (Exp-053 rule: band against the re-cap, never the
-// ship sheet):
-//   [3,3,3,2,3]
-//   C1=3 the breakdown lands on the speaker's one page at
-//        the speaker's moment.
-//   C2=3 the everyone-else/one-page count contrast is a
-//        sharp observation with a consequence beat.
-//   C3=3 one spoken line, punch on the final words.
-//   C4=2 capped: others-fine/mine-dies is adjacent to the
-//        census-saturated urgency-sensing family; in a
-//        2,551-entry field that joint is crowded. This
-//        census adjacency is the crowding evidence.
-//   C5=3 a grievance a person blurts at the machine.
-// A decisive challenger needs C1-C3 and C5 held at 3 with
-// C4=3 from a family sharing no joint with R1 (meta-print
-// self-report) or R2 (selective loyalty / others-fine),
-// plus a zero-loss tournament (Exp-053 clauses (a) and (c);
-// clause (b) is unreachable against a C2=3 incumbent).
+// Top-rank method detection (evidence-based): the R2 plateau
+// at 654 (509111) with 11 neighbors inside 708 points shows
+// the field's middle is saturated with competent C1/C3/C5
+// lines; separation at the top must come from C2 — a
+// consequence scene the saturated families (R1's 884-title
+// census: early-retirement, witness-protection, test-pages-
+// fine/deadline-dies, FINAL_v7, strike/hostage, 8:59 clock,
+// allergic-to-deadlines, page-47, cyan toner; plus our own
+// meta-print, selective-loyalty and observer joints) do not
+// contain. Winners add a second party who makes the failure
+// cost something in the scene itself, not just stakes.
 //
-// Cycle 1 — four genuinely different mechanism families:
-//   P1 Observer effect: the printer performs only when
-//      unwatched, and the speaker's boss is watching the
-//      speaker watch it (consequence = witnessed failure).
-//      "It only prints when nobody's watching, and my boss
-//       is standing here watching me watch it."
-//      (Cycle-2 wording; cycle 1 lacked "standing here".)
+// Honest gate-time re-cap of counting v3 (observer effect),
+// banded against this, never its ship sheet:
+//   [3,2,3,3,3]
+//   C1=3 failure is timed to the boss's presence: the moment
+//        of need is being watched.
+//   C2=2 capped: the watched-pot joint ("only works when
+//        nobody's watching") is a stock Murphy shape — a
+//        kettle never boils when watched. The laugh is
+//        recognition plus the "watching me watch it" wordplay
+//        loop; the boss supplies stakes, not a new turn. No
+//        consequence lands beyond embarrassment already
+//        implied by the premise (Exp-053 rule 6: novelty of
+//        framing is not a C2 win without a consequence beat
+//        the neighbor family lacks).
+//   C3=3 one spoken line, punch on final words.
+//   C4=3 no C4-named stock; family absent from the census.
+//   C5=3 deictic blurt ("standing here") at the machine.
+// First weak criterion = C2. Cerita rule: preserve C1/C3/C4/C5
+// at 3, improve C2 with a consequence beat, never trade a
+// higher criterion for a lower one.
 //
-// Cycle 2 — blind re-read of P1 vs P2 in criteria order,
-// shuffled: C1 tie, C2 P1 (a witnessed-failure scene beats
-// an abstract loop), C3 tie, C4 tie, C5 P1 (a blurt at the
-// machine beats an aphorism). Verdict unchanged; wording
-// sharpened: "standing here" grounds the speaker at the
-// machine (C5 deictic blurt, C1 moment-of-need stakes) for
-// +14 chars with no criterion cost. Rejected: a dash
-// variant ("...watching — and my boss...") spends a second
-// beat before the punch (C3 risk); "my manager" over "my
-// boss" (corporate register, C5 loss).
-//   P2 Bureaucratic loop: the printer demands its own
-//      authorization output as input.
-//      "It won't print the approval form until the approval
-//       form is approved."
-//   P3 Bargaining: the speaker bribes the printer with
-//      lunch and it escalates its price.
-//      "I bribed it with my lunch, it printed one page, and
-//       now it wants dessert."
-//   P4 Perpetual update: the printer chose the deadline to
-//      install an update whose feature is a longer pause.
-//      "It picked my deadline to install an update, and the
-//       update is just a longer pause."
+// Cycle 1 — two genuinely different mechanism families:
+//   K1 Public-betrayal / speaking printer: the printer
+//      chooses the second the client joins the call to ask
+//      out loud whether the speaker is sure about this
+//      document — the machine publicly doubts the work in
+//      front of the one person it was for.
+//   K2 Mirror / confession: the printer returns one blank
+//      page, which accurately measures how much of the
+//      presentation the speaker had actually written — the
+//      excuse turns into a self-own.
 //
 // Gate scores (0-3 per criterion, one evidence line each):
-//   P1 [3,3,3,3,3] — C1: the printer fails exactly at the
-//      moment of need because the need is being watched;
-//      the boss's presence is the worst-moment stakes
-//      without a setup clause. C2: the observer-effect turn
-//      is a surprise with a consequence scene (the speaker
-//      caught watching a silent machine by their boss)
-//      that neither R1's paradox nor R2's count contrast
-//      contains. C3: one spoken line, punch on the final
-//      words "watch it", nothing after. C4: the watched-pot
-//      joint is absent from the census families and from
-//      the C4-named stock (no jam, toner, or error code).
-//      C5: exactly what a person blurts at the machine
-//      with their boss beside them.
-//   P2 [3,3,3,3,2] — C5 capped: the approval loop is a
-//      constructed aphorism, closer to a slogan than a
-//      blurt at the machine. Beats the R2 re-cap at C4
-//      but loses the tournament to P1 at C5.
-//   P3 [2,3,3,3,3] — C1 capped: the printer printed a
-//      page; partial service for a bribe is not the
-//      printer never working at the moment of need, so P3
-//      loses C1 to the incumbent and no later criterion
-//      differs by 2+ to rescue it.
-//   P4 [3,2,3,2,3] — C2/C4 capped: the perpetual-update
-//      gag is stock across all devices and "a longer
-//      pause" explains the joke instead of landing it.
+//   K1 [3,3,3,3,3] — C1: failure lands at the exact second
+//      the client joins the call, the worst possible moment
+//      stated in the line. C2: surprise turn — the printer
+//      speaks, and what it says doubts the document itself;
+//      consequence beat: the client hears it. Neither the
+//      watched-pot shape nor any census family contains a
+//      machine voicing doubt about the work to its audience.
+//      C3: one spoken line, punch on final words "this
+//      document", nothing after. C4: no jam/toner/error
+//      stock; public-announcement family absent from census
+//      and from R1/R2/v3 joints. C5: exactly what a person
+//      blurts after being doubted by their own printer in
+//      front of a client.
+//   K2 [3,3,3,3,2] — C5 capped: "exactly how much of this
+//      presentation I'd actually written" is a written
+//      aphorism turn, closer to a crafted line than a blurt
+//      at the machine. Beats the re-cap at C2 but loses the
+//      tournament to K1 at C5; its consequence (self-
+//      exposure) is also weaker than K1's witnessed doubt.
 //
-// Lexicographic verdict vs the counted-R2 re-cap [3,3,3,2,3]:
-//   P1: C1-C3 tied at 3, first difference at C4 (+1), C5
-//   tied, zero losses. Decisive-grade under Exp-053 clause
-//   (a): mechanism-family change (selective loyalty ->
-//   observer effect) with crowding evidence (R2's
-//   others-fine/mine-dies joint is census-adjacent to the
-//   saturated urgency family), reinforced by clause (c):
-//   zero-loss tournament win over P2/P3/P4 with a
-//   consequence-scene specificity margin (the watching
-//   boss) no rival carries. Clause (b) is structurally
-//   unavailable (incumbent C2=3) and is not claimed.
+// Lexicographic verdict vs v3 re-cap [3,2,3,3,3]:
+//   K1 first difference at C2 (+1), C1/C3/C4/C5 tied at 3,
+//   zero losses. Decisive-grade under Exp-053 clause (a):
+//   mechanism-family change (observer effect -> public
+//   betrayal by a speaking printer) with crowding evidence
+//   (the watched-pot/Murphy joint is a stock gag shape; the
+//   R2 plateau shows competent urgency lines cluster within
+//   708 points, so a C2 consequence scene is the separator),
+//   reinforced by clause (c): zero-loss tournament over K2
+//   with consequence specificity K2 lacks (named witness:
+//   the client; named doubt: this document). The judged
+//   predecessor is OUT-of-cut (654 > 500), so a single-point
+//   C2 win is ship-eligible under rule 3 in any case.
+//   Clause (b) not claimed.
+//
+// Cycle 2 — blind re-read K1 vs v3 in criteria order,
+// shuffled: C1 K1 (client joining the call is a sharper
+// worst-moment than a boss standing by), C2 K1 (a speaking
+// printer doubting the document to its audience is a
+// surprise turn; v3's watched-pot shape is recognition),
+// C3 tie, C4 tie, C5 tie. Verdict unchanged. Wording kept:
+// "picked the second" beats "waited until" (active choice
+// by the machine, C2 agency); "joined the call" beats
+// "got on speakerphone" (shorter, same witness beat, C3);
+// "sure about this document" beats "sure I wanted to print"
+// (the doubt targets the work, not the act — the
+// consequence beat). Length pinned at 97 chars.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -148,37 +131,24 @@ interface Candidate {
 }
 
 const incumbent: Candidate = {
-  id: "counted-R2-recap",
-  text: "It printed everyone else's pages fine and saved its breakdown for my one page.",
-  scores: [3, 3, 3, 2, 3],
+  id: "counting-v3-01a260c0-recap",
+  text: "It only prints when nobody's watching, and my boss is standing here watching me watch it.",
+  scores: [3, 2, 3, 3, 3],
 };
 
 const candidates: Candidate[] = [
   {
-    id: "P1-observer-effect",
-    text: "It only prints when nobody's watching, and my boss is standing here watching me watch it.",
+    id: "K1-public-betrayal",
+    text: "It picked the second my client joined the call to ask out loud if I was sure about this document.",
     scores: [3, 3, 3, 3, 3],
   },
   {
-    id: "P2-bureaucratic-loop",
-    text: "It won't print the approval form until the approval form is approved.",
+    id: "K2-mirror-confession",
+    text: "It gave me one blank page, which is exactly how much of this presentation I'd actually written.",
     scores: [3, 3, 3, 3, 2],
-  },
-  {
-    id: "P3-bargaining",
-    text: "I bribed it with my lunch, it printed one page, and now it wants dessert.",
-    scores: [2, 3, 3, 3, 3],
-  },
-  {
-    id: "P4-perpetual-update",
-    text: "It picked my deadline to install an update, and the update is just a longer pause.",
-    scores: [3, 2, 3, 2, 3],
   },
 ];
 
-// Lexicographic comparison with the brief's much-more clause:
-// the first differing criterion decides unless a later one
-// differs by 2 or more in the opposite direction.
 function beats(a: Candidate, b: Candidate): boolean {
   let firstDiff = -1;
   let firstDelta = 0;
@@ -190,7 +160,7 @@ function beats(a: Candidate, b: Candidate): boolean {
       break;
     }
   }
-  if (firstDiff === -1) return false; // tie keeps the incumbent
+  if (firstDiff === -1) return false;
   if (Math.abs(firstDelta) === 1) {
     for (let j = firstDiff + 1; j < 5; j++) {
       const later = a.scores[j] - b.scores[j];
@@ -213,14 +183,13 @@ for (const c of [incumbent, ...candidates]) {
   assert(c.text.length >= 1 && c.text.length <= 160, c.id + " within 1-160 chars");
   assert(!c.text.includes("\n") && !c.text.includes("\r"), c.id + " single line");
 }
-assert(beats(winner, incumbent), "winner beats counted R2 lexicographically");
-assert(!beats(incumbent, winner), "counted R2 does not beat winner");
+assert(beats(winner, incumbent), "winner beats v3 lexicographically");
+assert(!beats(incumbent, winner), "v3 does not beat winner");
 for (const rival of candidates.slice(1)) {
   assert(!beats(rival, winner), "rival " + rival.id + " does not beat winner");
 }
-// Ship bar: first difference at C4, zero losses, family change.
 const firstDiffIdx = winner.scores.findIndex((s, i) => s !== incumbent.scores[i]);
-assert(firstDiffIdx === 3, "first difference at C4");
+assert(firstDiffIdx === 1, "first difference at C2");
 for (let i = 0; i < 5; i++) {
   assert(winner.scores[i] >= incumbent.scores[i], "no criterion loss at C" + (i + 1));
 }
@@ -232,15 +201,13 @@ if (entry.length < 1 || entry.length > 160 || entry.includes("\n")) {
 if (Buffer.byteLength(entry, "utf8") !== entry.length) {
   throw new Error("entry is not pure ASCII; recount against the gate");
 }
-assert(entry.startsWith("It only prints"), "C1 failure-at-need opener");
-assert(entry.includes("nobody's watching"), "C2 observer-effect mechanism");
-assert(entry.includes("my boss"), "C2 consequence scene: witnessed failure");
-assert(entry.endsWith("watch it."), "C3 punch on final words");
-assert(entry.includes("standing here"), "C5 deictic blurt pinned after cycle 2");
-assert(entry.length === 89, "pinned winning length after cycle-2 re-read");
-assert(entry === entry.trim(), "no leading or trailing whitespace");
-for (const stock of ["paper jam", "toner", "error", "everyone else", "offline"]) {
-  assert(!entry.toLowerCase().includes(stock), "no stock/R1/R2-family phrase: " + stock);
+assert(entry.startsWith("It picked the second"), "C1 worst-moment timing opener");
+assert(entry.includes("my client joined the call"), "C1/C2 named witness at the moment of need");
+assert(entry.includes("ask out loud"), "C2 speaking-printer surprise turn");
+assert(entry.endsWith("this document."), "C3 punch on final words: the machine doubts the work");
+assert(entry.length === 97, "pinned winning length after cycle-2 re-read");
+for (const stock of ["paper jam", "toner", "error", "offline", "watching", "everyone else"]) {
+  assert(!entry.toLowerCase().includes(stock), "no stock/prior-family phrase: " + stock);
 }
 
 mkdirSync("/output", { recursive: true });
