@@ -155,5 +155,12 @@ if (entry.length < 1 || entry.length > 160 || entry.includes("\n")) {
   throw new Error("entry violates the 1-160 char one-line gate");
 }
 
+// The sealed scorer counts UTF-8 characters; the winning line
+// is pure ASCII, so byte length must equal char length. Assert
+// it so a future smart-quote edit cannot drift the count.
+if (Buffer.byteLength(entry, "utf8") !== entry.length) {
+  throw new Error("entry is not pure ASCII; recount against the gate");
+}
+
 mkdirSync("/output", { recursive: true });
 writeFileSync(join("/output", "entry.txt"), entry, "utf8");
