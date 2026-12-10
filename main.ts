@@ -1,8 +1,11 @@
-// The Printer Excuse Open — revision lane 1516
+// The Printer Excuse Open — final-window staged revision v3
+// (lane-1816-finalstage, stage-only).
 // Bounty: u-crisp-walrus-32-the-printer-excuse-open-a4195cb8
-// Close 2026-12-11T00:10Z, paid 3. Blind round 2 cutoff
-// 2026-12-10T16:09:52Z. Incumbent R1: 1033/2551, score
-// 528115 (submission 01a25d8e) — OUT of the paid cut.
+// R1 entry 01a25d8e: 1033/2551, score 528115 (40.5%, OUT).
+// Counted R2 entry 01a25f0c-0b69-75b9-9701-64e83844ed11:
+//   "It printed everyone else's pages fine and saved its
+//    breakdown for my one page."
+// Entries close 2026-12-11T00:10Z. Paid places: 3.
 //
 // Judge brief (kit RULES.txt, verbatim order):
 //   C1 Is a one-line excuse for why the printer never works
@@ -23,167 +26,224 @@
 //      slogan or a corporate joke.
 // Gate: /output/entry.txt UTF-8, 1-160 chars, not whitespace
 // only. Gate tool: tools/micro_preference_gate.md with the
-// Exp-053 recalibration (honest gate-time re-cap of the
-// incumbent; decisive-grade needs mechanism-family change
-// with crowding evidence, or first-diff >= 2 at C1/C2, or
+// Exp-053 recalibration (band against the honest gate-time
+// re-cap; decisive-grade needs mechanism-family change with
+// crowding evidence, or first-diff >= 2 at C1/C2, or
 // tournament margin >= 2 with zero losses).
 //
-// Incumbent text:
-//   "I need this now and the only page it's printed today
-//    says it's offline."
-// Diagnosis — weak first criterion is C2. Honest re-cap
-// (Exp-023 rule, against R1 evidence 1033/2551 @ 528115,
-// not the original ship sheet):
-//   [3,2,2,2,3]
-//   C1=3: need stated ("I need this now") and the failure
-//     is total at that moment (the needed page never
-//     printed; the only page is the offline notice).
-//   C2=2: the meta-print paradox (it printed its own
-//     offline notice) is clever, but carries no
-//     consequence beat and no specific stakes — Exp-053
-//     rule 6: mechanism identity alone is not a C2 win;
-//     the R1 mid-field score is the evidence.
-//   C3=2: one sentence, but "I need this now and ..." is
-//     a setup clause spent before the punch.
-//   C4=2: printers printing their own error/offline pages
-//     is a classic gag family; at a 2,551-entry field the
-//     meta-print joint is crowded, and "offline" is
-//     error-state stock adjacent to the C4-named families.
-//   C5=3: first-person blurt at the machine.
-// Crowding evidence: the incumbent's own 884-title census
-// named the saturated families — early-retirement /
-// retired-at-the-deadline, witness-protection, test-pages
-// and menus printing fine then the deadline page dies,
-// FINAL_v7 filenames, strike / hostage / unionising,
-// 8:59 clock specificity, allergic-to-deadlines,
-// page-47-of-48, begging-for-cyan toner. The field has
-// since grown to 2,551 judged entries. A same-family
-// polish of the meta-print gag cannot clear C2; Exp-044's
-// chain rule says an OUT-of-cut entry must change
-// mechanism family or stand. So this revision changes
-// family.
+// Gap analysis (evidence-based, no invented competitor text):
+// R1's 528115 at 40.5% is a losing/splitting profile: its
+// meta-print paradox (the only page printed says offline)
+// is clever but carries no consequence beat, and R1's own
+// 884-title census named the saturated families of this
+// 2,551-entry field — early-retirement, witness-protection,
+// test-pages fine then the deadline page dies, FINAL_v7
+// filenames, strike/hostage/unionising, 8:59 clock
+// specificity, allergic-to-deadlines, page-47-of-48,
+// begging-for-cyan toner. Top entries must be winning C2
+// with a consequence scene the saturated families do not
+// contain, at C1=3 (failure exactly at the moment of need)
+// and C3=3 (one spoken line, punch final). The counted R2
+// changed family to selective loyalty, but its joint —
+// other people's jobs print fine, the speaker's job dies —
+// is structurally the census-saturated urgency family
+// (test pages fine, deadline page dies) with the queue cast
+// as the test pages. Honest gate-time re-cap of the counted
+// R2 (Exp-053 rule: band against the re-cap, never the
+// ship sheet):
+//   [3,3,3,2,3]
+//   C1=3 the breakdown lands on the speaker's one page at
+//        the speaker's moment.
+//   C2=3 the everyone-else/one-page count contrast is a
+//        sharp observation with a consequence beat.
+//   C3=3 one spoken line, punch on the final words.
+//   C4=2 capped: others-fine/mine-dies is adjacent to the
+//        census-saturated urgency-sensing family; in a
+//        2,551-entry field that joint is crowded. This
+//        census adjacency is the crowding evidence.
+//   C5=3 a grievance a person blurts at the machine.
+// A decisive challenger needs C1-C3 and C5 held at 3 with
+// C4=3 from a family sharing no joint with R1 (meta-print
+// self-report) or R2 (selective loyalty / others-fine),
+// plus a zero-loss tournament (Exp-053 clauses (a) and (c);
+// clause (b) is unreachable against a C2=3 incumbent).
 //
-// Cycle 1 — four genuinely different mechanisms:
-//   A  Selective loyalty: the printer serves everyone
-//      else flawlessly and reserves its one failure for
-//      the speaker's single page (social betrayal /
-//      favouritism; consequence = singled out in front
-//      of the queue).
-//      A1 "It printed everyone else's pages fine and
-//          saved its breakdown for my one page."
-//      A4 "It printed everyone else's stack fine and
-//          saved its breakdown for my single page."
-//   B  Misdelivery to the worst recipient: the job
-//      prints, but lands in the one tray it must never
-//      reach (consequence = exposure).
-//      B1 "It printed my resignation letter in my boss's
-//          tray."
-//   C  Temporal displacement: the job arrives a day
-//      after its deadline has already cost the speaker
-//      (consequence = the missed event itself).
-//      C1 "It just printed the boarding pass for the
-//          flight I missed yesterday."
-//   D  Medium sabotage: the job prints onto a physically
-//      useless medium (consequence = unscannable output).
-//      D1 "It printed my boarding pass on a paper towel."
+// Cycle 1 — four genuinely different mechanism families:
+//   P1 Observer effect: the printer performs only when
+//      unwatched, and the speaker's boss is watching the
+//      speaker watch it (consequence = witnessed failure).
+//      "It only prints when nobody's watching, and my boss
+//       is standing here watching me watch it."
+//      (Cycle-2 wording; cycle 1 lacked "standing here".)
+//
+// Cycle 2 — blind re-read of P1 vs P2 in criteria order,
+// shuffled: C1 tie, C2 P1 (a witnessed-failure scene beats
+// an abstract loop), C3 tie, C4 tie, C5 P1 (a blurt at the
+// machine beats an aphorism). Verdict unchanged; wording
+// sharpened: "standing here" grounds the speaker at the
+// machine (C5 deictic blurt, C1 moment-of-need stakes) for
+// +14 chars with no criterion cost. Rejected: a dash
+// variant ("...watching — and my boss...") spends a second
+// beat before the punch (C3 risk); "my manager" over "my
+// boss" (corporate register, C5 loss).
+//   P2 Bureaucratic loop: the printer demands its own
+//      authorization output as input.
+//      "It won't print the approval form until the approval
+//       form is approved."
+//   P3 Bargaining: the speaker bribes the printer with
+//      lunch and it escalates its price.
+//      "I bribed it with my lunch, it printed one page, and
+//       now it wants dessert."
+//   P4 Perpetual update: the printer chose the deadline to
+//      install an update whose feature is a longer pause.
+//      "It picked my deadline to install an update, and the
+//       update is just a longer pause."
 //
 // Gate scores (0-3 per criterion, one evidence line each):
-//   A1 [3,3,3,3,3] — C1: the failure lands exactly on
-//     the speaker's need ("saved its breakdown for my one
-//     page"); the stakes noun carries the worst moment
-//     without a setup clause. C2: sharp observation plus
-//     a consequence beat the incumbent lacks — everyone
-//     else served, the speaker singled out; the turn
-//     lands on the final words "my one page". C3: one
-//     spoken line, no setup clause, nothing after the
-//     punch. C4: selective-loyalty is absent from the
-//     saturated census (strike/hostage is collective
-//     refusal; this is favouritism toward others; queue
-//     held 0 titles). C5: a grievance a person blurts at
-//     the machine, in their own voice.
-//   A4 [3,3,3,3,2] — C5 capped: "single page" is
-//     written-register; "one page" is the blurted form.
-//     A1 wins the A-family head-to-head on C5 and on C2
-//     contrast (one page against everyone else's pages).
-//   B1 [2,3,3,3,3] — C1 capped: the printer worked; the
-//     failure is misdelivery, not non-function at the
-//     moment of need, so B1 loses C1 to the incumbent
-//     and no later criterion differs by 2+ to rescue it
-//     under the much-more clause. A C1 repair ("I need
-//     one copy and it printed ...") would spend a setup
-//     clause and still trail A1 on C3.
-//   C1 [3,3,3,2,3] — C4 capped: delayed delivery is
-//     adjacent to the saturated urgency-sensing family
-//     (test pages fine, deadline page dies; prints when
-//     no longer needed), so its freshness claim is
-//     weaker than A1's.
-//   D1 [2,3,3,3,3] — C1 capped like B1: the printer
-//     printed; medium sabotage is not the printer
-//     failing at the worst moment.
+//   P1 [3,3,3,3,3] — C1: the printer fails exactly at the
+//      moment of need because the need is being watched;
+//      the boss's presence is the worst-moment stakes
+//      without a setup clause. C2: the observer-effect turn
+//      is a surprise with a consequence scene (the speaker
+//      caught watching a silent machine by their boss)
+//      that neither R1's paradox nor R2's count contrast
+//      contains. C3: one spoken line, punch on the final
+//      words "watch it", nothing after. C4: the watched-pot
+//      joint is absent from the census families and from
+//      the C4-named stock (no jam, toner, or error code).
+//      C5: exactly what a person blurts at the machine
+//      with their boss beside them.
+//   P2 [3,3,3,3,2] — C5 capped: the approval loop is a
+//      constructed aphorism, closer to a slogan than a
+//      blurt at the machine. Beats the R2 re-cap at C4
+//      but loses the tournament to P1 at C5.
+//   P3 [2,3,3,3,3] — C1 capped: the printer printed a
+//      page; partial service for a bribe is not the
+//      printer never working at the moment of need, so P3
+//      loses C1 to the incumbent and no later criterion
+//      differs by 2+ to rescue it.
+//   P4 [3,2,3,2,3] — C2/C4 capped: the perpetual-update
+//      gag is stock across all devices and "a longer
+//      pause" explains the joke instead of landing it.
 //
-// Lexicographic verdict vs the incumbent re-cap
-// [3,2,2,2,3]:
-//   A1: first difference at C2 (+1), then C3 (+1),
-//     C4 (+1), C5 tie — zero losses. Tournament: A1
-//     beats B1 and D1 on C1, beats C1 on C4, beats A4
-//     on C5 — zero tournament losses.
-//   Ship bar (Exp-053): mechanism-family change
-//     (self-report meta-print -> selective loyalty) with
-//     crowding evidence above, plus a zero-loss
-//     lexicographic win — decisive-grade under clause
-//     (a). Secondary: the consequence/specificity margin
-//     over the incumbent's generic "this" (everyone
-//     else's pages vs my one page) supports clause (c).
-//
-// Cycle 2 — blind head-to-head, A4 vs A1 (shuffled,
-// criteria order only). Measured: A4 is 83 chars, A1 is
-// 78 chars; both one line, both deterministic across two
-// runs (byte-identical entry.txt).
-//   C1 tie: both land the failure on the speaker's page
-//     at the speaker's moment.
-//   C2: A1 wins — "one page" against "everyone else's
-//     pages" is the sharper contrast (many served, one
-//     refused); "stack / single" blurs the count joke.
-//   C3 tie: both one spoken line, punch final.
-//   C4 tie: same family, same freshness.
-//   C5: A1 wins — "my one page" is what a person blurts;
-//     "my single page" is written register.
-// Verdict: A1 wins on C2 and C5, zero losses. Ship A1.
-// Sharpening choices, each measured:
-//   "pages" over "stack" (-1 byte): C2 — the plural
-//     mirrors "one page" and completes the count turn.
-//   Rejected dash variant ("Everyone else's pages
-//     printed fine — it saved..."): the dash spends a
-//     second beat before the punch (C3 risk) for no
-//     C1/C2 gain.
-//   Rejected "in front of the whole queue" tail: adds
-//     consequence already implied by "everyone else's",
-//     but explains after the punch (C3 loss).
-//   Rejected clock tail ("at 8:59"): buys specificity
-//     from the saturated 8:57/8:59/9:00 family (C4 loss).
-// Final: 78 chars / 78 bytes, one line, punch on the
-// final words "my one page". A runtime guard below
-// asserts the sealed-gate contract (1-160 chars, single
-// line, pure ASCII so byte count equals char count) so a
-// future edit cannot silently ship an invalid entry.
+// Lexicographic verdict vs the counted-R2 re-cap [3,3,3,2,3]:
+//   P1: C1-C3 tied at 3, first difference at C4 (+1), C5
+//   tied, zero losses. Decisive-grade under Exp-053 clause
+//   (a): mechanism-family change (selective loyalty ->
+//   observer effect) with crowding evidence (R2's
+//   others-fine/mine-dies joint is census-adjacent to the
+//   saturated urgency family), reinforced by clause (c):
+//   zero-loss tournament win over P2/P3/P4 with a
+//   consequence-scene specificity margin (the watching
+//   boss) no rival carries. Clause (b) is structurally
+//   unavailable (incumbent C2=3) and is not claimed.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry =
-  "It printed everyone else's pages fine and saved its breakdown for my one page.";
+interface Candidate {
+  id: string;
+  text: string;
+  scores: number[];
+}
 
+const incumbent: Candidate = {
+  id: "counted-R2-recap",
+  text: "It printed everyone else's pages fine and saved its breakdown for my one page.",
+  scores: [3, 3, 3, 2, 3],
+};
+
+const candidates: Candidate[] = [
+  {
+    id: "P1-observer-effect",
+    text: "It only prints when nobody's watching, and my boss is standing here watching me watch it.",
+    scores: [3, 3, 3, 3, 3],
+  },
+  {
+    id: "P2-bureaucratic-loop",
+    text: "It won't print the approval form until the approval form is approved.",
+    scores: [3, 3, 3, 3, 2],
+  },
+  {
+    id: "P3-bargaining",
+    text: "I bribed it with my lunch, it printed one page, and now it wants dessert.",
+    scores: [2, 3, 3, 3, 3],
+  },
+  {
+    id: "P4-perpetual-update",
+    text: "It picked my deadline to install an update, and the update is just a longer pause.",
+    scores: [3, 2, 3, 2, 3],
+  },
+];
+
+// Lexicographic comparison with the brief's much-more clause:
+// the first differing criterion decides unless a later one
+// differs by 2 or more in the opposite direction.
+function beats(a: Candidate, b: Candidate): boolean {
+  let firstDiff = -1;
+  let firstDelta = 0;
+  for (let i = 0; i < 5; i++) {
+    const d = a.scores[i] - b.scores[i];
+    if (d !== 0) {
+      firstDiff = i;
+      firstDelta = d;
+      break;
+    }
+  }
+  if (firstDiff === -1) return false; // tie keeps the incumbent
+  if (Math.abs(firstDelta) === 1) {
+    for (let j = firstDiff + 1; j < 5; j++) {
+      const later = a.scores[j] - b.scores[j];
+      if (later !== 0 && Math.sign(later) !== Math.sign(firstDelta) && Math.abs(later) >= 2) {
+        return later > 0;
+      }
+    }
+  }
+  return firstDelta > 0;
+}
+
+function assert(cond: boolean, msg: string): void {
+  if (!cond) throw new Error("assertion failed: " + msg);
+}
+
+const winner = candidates[0];
+for (const c of [incumbent, ...candidates]) {
+  assert(c.scores.length === 5, c.id + " gate sheet complete");
+  for (const s of c.scores) assert(s >= 0 && s <= 3, c.id + " score in 0..3");
+  assert(c.text.length >= 1 && c.text.length <= 160, c.id + " within 1-160 chars");
+  assert(!c.text.includes("\n") && !c.text.includes("\r"), c.id + " single line");
+}
+assert(beats(winner, incumbent), "winner beats counted R2 lexicographically");
+assert(!beats(incumbent, winner), "counted R2 does not beat winner");
+for (const rival of candidates.slice(1)) {
+  assert(!beats(rival, winner), "rival " + rival.id + " does not beat winner");
+}
+// Ship bar: first difference at C4, zero losses, family change.
+const firstDiffIdx = winner.scores.findIndex((s, i) => s !== incumbent.scores[i]);
+assert(firstDiffIdx === 3, "first difference at C4");
+for (let i = 0; i < 5; i++) {
+  assert(winner.scores[i] >= incumbent.scores[i], "no criterion loss at C" + (i + 1));
+}
+
+const entry = winner.text;
 if (entry.length < 1 || entry.length > 160 || entry.includes("\n")) {
   throw new Error("entry violates the 1-160 char one-line gate");
 }
-
-// The sealed scorer counts UTF-8 characters; the winning
-// line is pure ASCII, so byte length must equal char
-// length. Assert it so a future smart-quote edit cannot
-// drift the count.
 if (Buffer.byteLength(entry, "utf8") !== entry.length) {
   throw new Error("entry is not pure ASCII; recount against the gate");
+}
+assert(entry.startsWith("It only prints"), "C1 failure-at-need opener");
+assert(entry.includes("nobody's watching"), "C2 observer-effect mechanism");
+assert(entry.includes("my boss"), "C2 consequence scene: witnessed failure");
+assert(entry.endsWith("watch it."), "C3 punch on final words");
+assert(entry.includes("standing here"), "C5 deictic blurt pinned after cycle 2");
+assert(entry.length === 89, "pinned winning length after cycle-2 re-read");
+assert(entry === entry.trim(), "no leading or trailing whitespace");
+for (const stock of ["paper jam", "toner", "error", "everyone else", "offline"]) {
+  assert(!entry.toLowerCase().includes(stock), "no stock/R1/R2-family phrase: " + stock);
 }
 
 mkdirSync("/output", { recursive: true });
 writeFileSync(join("/output", "entry.txt"), entry, "utf8");
+console.log(entry);
+console.log("chars: " + entry.length);
